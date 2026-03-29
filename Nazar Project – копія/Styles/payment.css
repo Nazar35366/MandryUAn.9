@@ -1,0 +1,79 @@
+@import "variables.css";
+
+.payment-card {
+    background-color: var(--white);
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.payment-card__title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.payment-form__group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.payment-form__label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--secondary);
+}
+
+.payment-form__input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.payment-form__row {
+    display: flex;
+    gap: 15px;
+}
+
+.payment-form__row .payment-form__group {
+    flex: 1;
+}
+
+.payment-form__actions {
+    display: flex;         
+    justify-content: center; 
+    align-items: center;     
+    gap: 50px;               
+    margin-top: 30px; 
+    margin-left: 45px;
+}
+
+.payment-card__back {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+}
+
+.payment-card__back:hover {
+    text-decoration: underline;
+}
+
+.img-src {
+    height: 50px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 45px;
+}
+
